@@ -1,0 +1,12 @@
+{
+  "name": "ai-agent-skills",
+  "version": "0.1.0",
+  "description": "Reusable AI agent skills for developer workflows: smart git operations, eval system design, and more.",
+  "author": {
+    "name": "stealth0106",
+    "url": "https://github.com/stealth0106"
+  },
+  "repository": "https://github.com/stealth0106/ai-agent-skills",
+  "license": "MIT",
+  "keywords": ["skills", "git", "evals", "developer-tools", "ai-agent", "claude-code"]
+}
